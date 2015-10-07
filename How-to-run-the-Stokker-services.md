@@ -1,5 +1,3 @@
-Note: This is a draft
-
 ## How to run the Stokker and PortfolioManager services
 
 Both services are Spring-Boot-based, so you can easily run them by executing either of these command sets from the project root directory:
